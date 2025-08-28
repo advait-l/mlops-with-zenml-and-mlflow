@@ -2,7 +2,7 @@
 
 A machine learning project that predicts customer satisfaction using ZenML pipelines, MLflow for experiment tracking, and Streamlit for the web interface.
 
-## 🚀 Project Overview
+## Project Overview
 
 This project implements an end-to-end machine learning pipeline for predicting customer satisfaction. It uses the Olist e-commerce dataset to train models that can predict customer satisfaction scores based on various features.
 
@@ -14,7 +14,7 @@ This project implements an end-to-end machine learning pipeline for predicting c
 - **Model Deployment**: Automated model deployment and serving
 - **Data Processing**: Comprehensive data cleaning and preprocessing
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 customer-satisfaction/
@@ -49,7 +49,7 @@ customer-satisfaction/
 └── __pycache__/                      # Python cache files (excluded from git)
 ```
 
-## 🛠️ Installation
+## Installation
 
 ### Prerequisites
 
@@ -104,7 +104,7 @@ customer-satisfaction/
    zenml stack register mlflow_stack -a default -o default -d mlflow -e mlflow_tracker --set
    ```
 
-## 🚀 Usage
+## Usage
 
 ### 1. Training Pipeline
 
@@ -174,14 +174,14 @@ View experiment tracking and model registry:
 mlflow ui --backend-store-uri <tracking-uri>
 ```
 
-## 📊 Model Information
+## Model Information
 
 - **Default Model**: Linear Regression
 - **Evaluation Metrics**: R² Score, RMSE
 - **Features**: Customer and order-related features from the Olist dataset
 - **Target**: Customer satisfaction score
 
-## 🔧 Configuration
+## Configuration
 
 The project uses configuration classes defined in `steps/config.py`:
 
@@ -189,7 +189,7 @@ The project uses configuration classes defined in `steps/config.py`:
 
 You can modify the configuration to experiment with different models and parameters.
 
-## 📈 Pipeline Architecture
+## Pipeline Architecture
 
 ### Training Pipeline
 
@@ -206,7 +206,7 @@ You can modify the configuration to experiment with different models and paramet
 4. **Health Check**: Verify deployment status
 
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -223,7 +223,7 @@ For issues and questions:
 - Review [MLflow documentation](https://mlflow.org/docs/latest/index.html)
 - Consult [Streamlit documentation](https://docs.streamlit.io/)
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - [ ] Add more ML algorithms (Random Forest, XGBoost, Neural Networks)
 - [ ] Implement feature engineering pipeline
